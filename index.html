@@ -1,9 +1,12 @@
-<!doctype html>
+ <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1524">
+  <meta name="author" content="Vamshi Gugulothu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vamshi-professional-portfolio.vercel.app/">
   <meta name="description" content="Portfolio of Vamshi Gugulothu — Civil Engineer and Quantity Surveyor focused on quantity surveying, billing, estimation and construction cost management.">
   <meta property="og:title" content="Vamshi Gugulothu | Civil Engineer & Quantity Surveyor">
   <meta property="og:description" content="Engineering clarity. Commercial control. Better-built outcomes.">
@@ -169,6 +172,29 @@
     .reveal.visible { opacity: 1; transform: translateY(0); }
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
+
+    /* VERSION 2 — QS WORKFLOW & PROFESSIONAL DETAIL */
+    .workflow-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; counter-reset:flow; }
+    .workflow-step { position:relative; min-height:190px; padding:23px 19px; border:1px solid var(--line); border-radius:15px; background:linear-gradient(150deg,rgba(22,48,69,.78),rgba(12,27,44,.7)); }
+    .workflow-step::before { counter-increment:flow; content:"0" counter(flow); display:block; color:var(--accent); font:11px 'DM Mono',monospace; letter-spacing:.12em; margin-bottom:27px; }
+    .workflow-step h3 { font-size:15px; margin:0 0 9px; letter-spacing:-.03em; }
+    .workflow-step p { color:var(--muted); font-size:11px; line-height:1.75; margin:0; }
+    .commercial-panel { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:30px; }
+    .commercial-box { padding:25px; border:1px solid var(--line); border-radius:16px; background:rgba(255,255,255,.022); }
+    .commercial-box h3 { font-size:15px; margin:0 0 16px; }
+    .deliverable-list { display:grid; gap:11px; }
+    .deliverable { display:flex; align-items:flex-start; gap:10px; color:#cbd9df; font-size:11px; }
+    .deliverable i { flex:0 0 7px; height:7px; margin-top:6px; border-radius:50%; background:var(--accent); }
+    .project-context { margin-top:20px; display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .context-card { padding:20px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.02); }
+    .context-card .context-label { color:var(--accent); font:9px 'DM Mono',monospace; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+    .context-card h3 { font-size:15px; margin:0 0 8px; }
+    .context-card p { color:var(--muted); font-size:11px; line-height:1.75; margin:0; }
+    .profile-strip { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+    .profile-strip span { border:1px solid rgba(105,224,180,.2); color:#cce9dd; background:rgba(105,224,180,.045); border-radius:999px; padding:8px 12px; font-size:10px; }
+    @media(max-width:900px) { .workflow-grid {grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:700px) { .workflow-grid,.commercial-panel,.project-context {grid-template-columns:1fr;} .workflow-step {min-height:unset;} }
+
     @media (max-width: 900px) {
       .nav-links { gap: 15px; }
       .nav-links a { font-size: 11px; }
@@ -226,7 +252,7 @@
         <span>VAMSHI GUGULOTHU<small> CIVIL ENGINEER / QUANTITY SURVEYOR</small></span>
       </a>
       <nav class="nav-links" id="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#capabilities">Capabilities</a><a href="#education">Education</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#capabilities">Capabilities</a><a href="#qs-framework">QS Workflow</a><a href="#education">Education</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
@@ -276,7 +302,7 @@
               <g stroke="#E9C889" stroke-width="1" opacity=".8"><path d="M89 444L220 484L351 444" stroke-dasharray="3 5"/><circle cx="220" cy="229" r="4" fill="#E9C889"/></g>
             </svg>
           </div>
-          <div class="hero-card"><span class="mini-label">CURRENT PROJECT</span><strong>Sattva Lake Ridge</strong><p>Neopolis, Kokapet · Hyderabad<br>Residential development</p></div>
+          <div class="hero-card"><span class="mini-label">CURRENT PROJECT</span><strong>Sattva Lakeridge</strong><p>Neopolis, Kokapet · Hyderabad<br>Residential development</p></div>
           <div class="hero-index">01—04</div>
         </div>
       </div>
@@ -307,7 +333,7 @@
         <div class="timeline reveal">
           <article class="timeline-item">
             <div class="timeline-date">February 2026 — Present</div>
-            <div class="timeline-content"><h3>Quantity Surveyor / Billing Engineer</h3><div class="timeline-company">Sattva Group · Client-side · Hyderabad, Telangana</div><p>Supporting quantity surveying and commercial review for Sattva Lake Ridge at Neopolis, Kokapet. Responsibilities include quantity take-off from GFC drawings, BOQ preparation, contractor RA bill scrutiny, measurement verification and certification support across civil and finishing packages.</p><div class="tag-row"><span class="tag">GFC Quantity Take-off</span><span class="tag">RA Bill Verification</span><span class="tag">BOQ</span><span class="tag">Rate Analysis</span><span class="tag">Finishing Measurements</span><span class="tag">Cost Review</span></div></div>
+            <div class="timeline-content"><h3>Quantity Surveyor / Billing Engineer</h3><div class="timeline-company">Sattva Group · Client-side · Hyderabad, Telangana</div><p>Supporting quantity surveying and commercial review for Sattva Lakeridge at Neopolis, Kokapet. Responsibilities include quantity take-off from GFC drawings, BOQ preparation, contractor RA bill scrutiny, measurement verification and certification support across civil and finishing packages.</p><div class="tag-row"><span class="tag">GFC Quantity Take-off</span><span class="tag">RA Bill Verification</span><span class="tag">BOQ</span><span class="tag">Rate Analysis</span><span class="tag">Finishing Measurements</span><span class="tag">Cost Review</span></div></div>
           </article>
           <article class="timeline-item">
             <div class="timeline-date">May 2024 — August 2025</div>
@@ -329,7 +355,7 @@
             <div class="project-art"><span class="project-number">PROJECT / 01</span><span class="project-type">RESIDENTIAL · HYDERABAD</span>
               <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="towerbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b4960"/><stop offset="1" stop-color="#0b1c30"/></linearGradient></defs><rect width="600" height="260" fill="url(#towerbg)"/><g stroke="#8ae8c5" fill="#15384b" fill-opacity=".7" stroke-width="1.3"><path d="M150 230V55L220 25L290 55V230Z"/><path d="M315 230V35L390 5L465 35V230Z"/><path d="M150 80H290M150 105H290M150 130H290M150 155H290M150 180H290M315 60H465M315 85H465M315 110H465M315 135H465M315 160H465M315 185H465" opacity=".65"/><path d="M185 45V230M220 30V230M255 45V230M350 22V230M390 8V230M430 22V230" opacity=".5"/></g><path d="M90 230H530" stroke="#dfc58d" stroke-width="2"/><g fill="#c7dedf" font-family="monospace" font-size="10" opacity=".7"><text x="25" y="28">NEOPOLIS / KOKAPET</text><text x="475" y="245">G+37</text></g><g stroke="#e9c889" stroke-dasharray="4 5" opacity=".7"><path d="M125 35V220M490 35V220"/></g></svg>
             </div>
-            <div class="project-body"><div class="project-meta"><span>Current role</span><span>·</span><span>Client-side QS</span></div><h3>Sattva Lake Ridge</h3><p>Residential development at Neopolis, Kokapet, Hyderabad. The development comprises six towers, two basements, three podium levels and a G+37 configuration.</p><div class="project-detail"><b>My focus</b><span>GFC quantity take-off, BOQ, RA bill verification, measurement checks and civil/finishing work certification support.</span></div></div>
+            <div class="project-body"><div class="project-meta"><span>Current role</span><span>·</span><span>Client-side QS</span></div><h3>Sattva Lakeridge</h3><p>Residential development at Neopolis, Kokapet, Hyderabad. The development comprises six towers, two basements, three podium levels and a G+37 configuration.</p><div class="project-detail"><b>My focus</b><span>GFC quantity take-off, BOQ, RA bill verification, measurement checks and civil/finishing work certification support.</span></div></div>
           </article>
           <article class="project-card reveal">
             <div class="project-art"><span class="project-number">PROJECT / 02</span><span class="project-type">AVIATION INFRASTRUCTURE</span>
@@ -348,6 +374,19 @@
               <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="seisbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34455e"/><stop offset="1" stop-color="#111d31"/></linearGradient></defs><rect width="600" height="260" fill="url(#seisbg)"/><g stroke="#9fe6cb" fill="none" stroke-width="1.2"><path d="M170 220V45H270V220M270 220V25H370V220M370 220V65H470V220"/><path d="M170 75H270M170 110H270M170 145H270M170 180H270M270 60H370M270 95H370M270 130H370M270 165H370M370 95H470M370 130H470M370 165H470" opacity=".7"/><path d="M145 220H495" stroke="#e9c889" stroke-width="2"/><path d="M130 225L150 210L170 225L190 210L210 225L230 210L250 225L270 210L290 225L310 210L330 225L350 210L370 225L390 210L410 225L430 210L450 225L470 210L490 225" stroke="#e9c889" opacity=".65"/></g><g fill="#d8e8e5" font-family="monospace" font-size="10" opacity=".75"><text x="25" y="28">SEISMIC RESPONSE / G+20</text><text x="412" y="245">ETABS MODEL</text></g><path d="M520 45V210" stroke="#e9c889" stroke-dasharray="4 5"/><path d="M510 55H530M510 200H530" stroke="#e9c889"/></svg>
             </div>
             <div class="project-body"><div class="project-meta"><span>Final-year project</span><span>·</span><span>Structural analysis</span></div><h3>Seismic Behaviour of a Multi-storey Building on Sloping Ground</h3><p>Academic study of a G+20 building considering soft storeys at different levels, using ETABS to examine seismic behaviour.</p><div class="project-detail"><b>My focus</b><span>Structural modelling and comparative seismic analysis as part of the undergraduate project.</span></div></div>
+          </article>
+        </div>
+
+        <div class="project-context">
+          <article class="context-card reveal">
+            <div class="context-label">Professional context / 01</div>
+            <h3>Residential construction · Client-side QS</h3>
+            <p>At Sattva Lakeridge, my work centres on GFC quantity take-offs, BOQ support, contractor RA bill scrutiny, measurement verification and civil/finishing package documentation.</p>
+          </article>
+          <article class="context-card reveal">
+            <div class="context-label">Professional context / 02</div>
+            <h3>Airport infrastructure · Contractor-side exposure</h3>
+            <p>At NCC Limited's Navi Mumbai International Airport project, I supported quantity take-offs, subcontractor bill checks and coordination for client-side approvals.</p>
           </article>
         </div>
       </div>
@@ -371,9 +410,50 @@
       </div>
     </section>
 
+
+    <section class="section" id="qs-framework">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="section-kicker eyebrow mono">05 / QUANTITY SURVEYING WORKFLOW</p><h2>Commercial control,<br><span class="accent">step by step.</span></h2></div>
+          <p class="section-intro">A practical workflow connecting drawings, quantities, site measurements and payment certification. This describes my working approach, not a claim of project-wide ownership.</p>
+        </div>
+        <div class="workflow-grid">
+          <article class="workflow-step reveal"><h3>Understand the scope</h3><p>Review the latest GFC drawings, BOQ descriptions, specifications, revisions and package boundaries before measurement.</p></article>
+          <article class="workflow-step reveal"><h3>Measure & quantify</h3><p>Prepare traceable quantity take-offs with drawing references, locations, levels and measurement assumptions.</p></article>
+          <article class="workflow-step reveal"><h3>Verify the claim</h3><p>Compare contractor-submitted quantities with approved scope, site measurements and supporting records.</p></article>
+          <article class="workflow-step reveal"><h3>Certify & record</h3><p>Document verified quantities, deviations, pending clarifications and bill references for review and certification.</p></article>
+        </div>
+        <div class="commercial-panel">
+          <div class="commercial-box reveal">
+            <h3>Typical QS deliverables</h3>
+            <div class="deliverable-list">
+              <div class="deliverable"><i></i><span>GFC drawing-based quantity take-off and quantity abstracts</span></div>
+              <div class="deliverable"><i></i><span>BOQ preparation, item descriptions and scope mapping</span></div>
+              <div class="deliverable"><i></i><span>RA bill scrutiny and claimed-versus-verified comparisons</span></div>
+              <div class="deliverable"><i></i><span>Rate analysis, cost estimates and measurement records</span></div>
+              <div class="deliverable"><i></i><span>Pending-document registers and bill-status trackers</span></div>
+            </div>
+          </div>
+          <div class="commercial-box reveal">
+            <h3>Measurement areas</h3>
+            <div class="deliverable-list">
+              <div class="deliverable"><i></i><span>Earthwork, excavation and backfilling</span></div>
+              <div class="deliverable"><i></i><span>PCC, RCC, reinforcement and formwork interfaces</span></div>
+              <div class="deliverable"><i></i><span>Waterproofing, masonry, plastering and punning</span></div>
+              <div class="deliverable"><i></i><span>Tiles, putty, primer, painting and façade finishes</span></div>
+              <div class="deliverable"><i></i><span>Cladding and miscellaneous structural steel works</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="profile-strip reveal">
+          <span>Client-side review perspective</span><span>Contractor-side billing exposure</span><span>Drawing-to-site traceability</span><span>Excel-based documentation</span>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="innovation">
       <div class="container">
-        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">05 / INNOVATION & INITIATIVE</p><h2>Thinking beyond<br><span class="accent">the drawing sheet.</span></h2></div><p class="section-intro">An independent concept exploring how quantity surveying services and practical cost information could become more accessible.</p></div>
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">06 / INNOVATION & INITIATIVE</p><h2>Thinking beyond<br><span class="accent">the drawing sheet.</span></h2></div><p class="section-intro">An independent concept exploring how quantity surveying services and practical cost information could become more accessible.</p></div>
         <div class="innovation-panel reveal">
           <div><p class="eyebrow mono">INDEPENDENT CONCEPT / IN DEVELOPMENT</p><h3>BuildQuant <span class="accent">Solutions</span></h3><p>A concept for a digital quantity surveying service that could help homeowners and construction stakeholders understand building quantities, BOQs and cost components through clear, structured information.</p><p>The direction is to turn measurement knowledge into simple tools and client-friendly workflows—not to replace professional design, engineering approvals or site verification.</p></div>
           <div class="innovation-list"><div><span>01</span>Building quantity estimation</div><div><span>02</span>BOQ and quantity statement formats</div><div><span>03</span>Budget and cost tracking templates</div><div><span>04</span>Rate analysis and measurement support</div></div>
@@ -383,7 +463,7 @@
 
     <section class="section" id="education">
       <div class="container">
-        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">06 / EDUCATION</p><h2>Strong fundamentals.<br><span class="accent">Continuous learning.</span></h2></div><p class="section-intro">A civil engineering foundation supported by practical project exposure and ongoing software development.</p></div>
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">07 / EDUCATION</p><h2>Strong fundamentals.<br><span class="accent">Continuous learning.</span></h2></div><p class="section-intro">A civil engineering foundation supported by practical project exposure and ongoing software development.</p></div>
         <div class="education-card reveal"><div><p class="eyebrow mono" style="margin-bottom:10px">BACHELOR OF ENGINEERING</p><h3>University College of Engineering, Osmania University</h3><p>Civil Engineering · Hyderabad, Telangana · Graduated 2024</p></div><div class="score"><strong>8.23</strong><span>CGPA / 10</span></div></div>
         <div class="tag-row reveal" style="margin-top:18px"><span class="tag">Revit Software Workshop · CANTER CADD</span><span class="tag">NIRMAAN Technical Symposium</span><span class="tag">Student Convener · NIRMAAN 2022 & 2023</span></div>
       </div>
@@ -391,7 +471,7 @@
 
     <section class="section" id="contact">
       <div class="container contact-wrap">
-        <div class="contact-copy reveal"><p class="section-kicker eyebrow mono">07 / CONTACT</p><h2>Let's build<br><span class="accent">something valuable.</span></h2><p>For professional opportunities, project discussions, quantity surveying collaboration or engineering conversations, feel free to connect.</p><div class="contact-actions"><a class="button filled" href="mailto:vamshigugul29@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button" href="https://www.linkedin.com/in/vamshigugul29/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div><p class="muted" style="font-size:10px;margin-top:17px">Available for professional networking and relevant opportunities.</p></div>
+        <div class="contact-copy reveal"><p class="section-kicker eyebrow mono">08 / CONTACT</p><h2>Let's build<br><span class="accent">something valuable.</span></h2><p>For professional opportunities, project discussions, quantity surveying collaboration or engineering conversations, feel free to connect.</p><div class="contact-actions"><a class="button filled" href="mailto:vamshigugul29@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button" href="https://www.linkedin.com/in/vamshigugul29/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div><p class="muted" style="font-size:10px;margin-top:17px">Available for professional networking and relevant opportunities.</p><p class="muted" style="font-size:10px;margin-top:10px">Project descriptions are high-level summaries. Detailed drawings, quantities and internal commercial records are not published.</p></div>
         <div class="contact-card reveal"><p class="eyebrow mono">CONTACT DETAILS</p><div class="contact-row"><span>Name</span><span>Vamshi Gugulothu</span></div><div class="contact-row"><span>Professional focus</span><span>Quantity Surveying / Billing</span></div><div class="contact-row"><span>Location</span><span>Hyderabad, Telangana, India</span></div><div class="contact-row"><span>Email</span><span>vamshigugul29@gmail.com</span></div><div class="contact-row"><span>Phone</span><span><a href="tel:+919618307687">+91 96183 07687</a></span></div><div class="contact-row"><span>LinkedIn</span><span><a href="https://www.linkedin.com/in/vamshigugul29/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vamshigugul29</a></span></div></div>
       </div>
     </section>
