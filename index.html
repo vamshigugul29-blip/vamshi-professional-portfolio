@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1524">
+  <meta name="description" content="Portfolio of Vamshi Gugulothu — Civil Engineer and Quantity Surveyor focused on quantity surveying, billing, estimation and construction cost management.">
+  <meta property="og:title" content="Vamshi Gugulothu | Civil Engineer & Quantity Surveyor">
+  <meta property="og:description" content="Engineering clarity. Commercial control. Better-built outcomes.">
+  <meta property="og:type" content="website">
+  <title>Vamshi Gugulothu | Civil Engineer & Quantity Surveyor</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root {
+      --bg: #091321;
+      --bg-2: #0d1a2b;
+      --panel: #102137;
+      --panel-2: #142941;
+      --ink: #edf4f7;
+      --muted: #a0b1bf;
+      --line: rgba(184, 207, 220, .14);
+      --accent: #69e0b4;
+      --accent-2: #b5f5dc;
+      --gold: #e9c889;
+      --max: 1160px;
+      --radius: 20px;
+      --shadow: 0 24px 70px rgba(0,0,0,.25);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Manrope', Arial, sans-serif; line-height: 1.65; }
+    body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: -1; background: radial-gradient(circle at 75% 6%, rgba(64,151,131,.13), transparent 27%), radial-gradient(circle at 5% 45%, rgba(48,89,134,.12), transparent 30%); }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    .mono { font-family: 'DM Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow { color: var(--accent); font-size: 11px; font-weight: 500; }
+    .section { padding: 108px 0; border-top: 1px solid var(--line); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 42px; }
+    .section-kicker { margin: 0 0 10px; }
+    h1,h2,h3,p { margin-top: 0; }
+    h2 { margin-bottom: 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.12; letter-spacing: -.055em; font-weight: 700; }
+    .section-intro { max-width: 430px; color: var(--muted); font-size: 14px; margin: 0; }
+    .accent { color: var(--accent); }
+    .muted { color: var(--muted); }
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(9,19,33,.84); backdrop-filter: blur(18px); border-bottom: 1px solid var(--line); }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -.04em; }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(105,224,180,.55); color: var(--accent); border-radius: 11px; font-size: 13px; letter-spacing: -.04em; background: rgba(105,224,180,.06); }
+    .brand small { display: block; color: var(--muted); font-size: 9px; font-family: 'DM Mono', monospace; letter-spacing: .14em; font-weight: 400; margin-top: -3px; }
+    .nav-links { display: flex; align-items: center; gap: 27px; }
+    .nav-links a { color: #c3d0d9; font-size: 12px; transition: color .2s ease; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta, .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid rgba(105,224,180,.55); padding: 12px 17px; border-radius: 999px; color: var(--accent-2); font-size: 12px; font-weight: 700; background: rgba(105,224,180,.07); transition: transform .2s ease, background .2s ease, border-color .2s ease; }
+    .nav-cta:hover, .button:hover { transform: translateY(-2px); background: rgba(105,224,180,.14); border-color: var(--accent); }
+    .button.filled { background: var(--accent); color: #082018; border-color: var(--accent); }
+    .button.filled:hover { background: #8debc9; }
+    .menu-toggle { display: none; border: 1px solid var(--line); color: var(--ink); background: transparent; border-radius: 10px; padding: 8px 11px; cursor: pointer; }
+
+    /* HERO */
+    .hero { min-height: 690px; padding: 88px 0 82px; position: relative; overflow: hidden; display: flex; align-items: center; }
+    .hero::after { content: ''; position: absolute; width: 650px; height: 650px; right: -210px; top: -30px; border: 1px solid rgba(105,224,180,.12); border-radius: 50%; box-shadow: 0 0 0 55px rgba(105,224,180,.025), 0 0 0 110px rgba(105,224,180,.02), 0 0 0 165px rgba(105,224,180,.015); pointer-events: none; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 62px; position: relative; z-index: 1; }
+    .availability { display: inline-flex; align-items: center; gap: 9px; border: 1px solid var(--line); background: rgba(255,255,255,.025); border-radius: 999px; padding: 7px 12px; color: #c4d1da; font-size: 10px; margin-bottom: 26px; }
+    .availability i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(105,224,180,.12); }
+    .hero h1 { font-size: clamp(48px, 6.2vw, 78px); line-height: .99; letter-spacing: -.075em; margin: 0 0 25px; max-width: 700px; }
+    .hero h1 span { color: var(--accent); }
+    .hero-copy { max-width: 590px; font-size: 16px; color: #adbdc9; line-height: 1.8; margin-bottom: 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 47px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .meta-item strong { display: block; font-size: 13px; font-weight: 700; }
+    .meta-item span { display: block; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: .1em; text-transform: uppercase; margin-top: 3px; }
+    .hero-visual { min-height: 465px; position: relative; display: flex; align-items: center; justify-content: center; }
+    .blueprint { position: relative; width: min(100%, 440px); aspect-ratio: 1 / 1.08; border: 1px solid rgba(153,191,205,.2); border-radius: 8px; background: linear-gradient(145deg, rgba(22,47,68,.92), rgba(10,26,43,.88)); overflow: hidden; box-shadow: var(--shadow); }
+    .blueprint::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(174,211,219,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(174,211,219,.08) 1px, transparent 1px); background-size: 30px 30px; mask-image: linear-gradient(to bottom, black, transparent 92%); }
+    .bp-label { position: absolute; z-index: 2; color: rgba(199,224,228,.55); font: 9px 'DM Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .bp-label.top { top: 18px; left: 20px; }
+    .bp-label.bottom { bottom: 18px; right: 20px; }
+    .building-svg { position: absolute; inset: 7% 5% 10%; width: 90%; height: 83%; }
+    .hero-card { position: absolute; z-index: 3; bottom: 8%; left: -38px; width: 230px; padding: 18px; background: rgba(11,27,44,.94); border: 1px solid rgba(105,224,180,.28); box-shadow: var(--shadow); border-radius: 14px; }
+    .hero-card .mini-label { color: var(--accent); font: 9px 'DM Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-card strong { display: block; font-size: 16px; line-height: 1.25; margin: 8px 0 5px; }
+    .hero-card p { color: var(--muted); font-size: 10px; margin: 0; }
+    .hero-index { position: absolute; z-index: 2; right: -10px; top: 14%; color: rgba(105,224,180,.26); font-size: 70px; font-weight: 800; letter-spacing: -.08em; writing-mode: vertical-rl; }
+
+    /* ABOUT */
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+    .about-aside { border-left: 2px solid var(--accent); padding: 4px 0 4px 22px; height: fit-content; }
+    .about-aside strong { display: block; font-size: 18px; line-height: 1.45; letter-spacing: -.03em; }
+    .about-aside span { display: block; color: var(--muted); font: 10px 'DM Mono', monospace; letter-spacing: .12em; text-transform: uppercase; margin-top: 12px; }
+    .about-content p { color: #adbdc9; font-size: 14px; line-height: 1.95; margin-bottom: 17px; }
+    .principles { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 30px; }
+    .principle { padding: 15px; border: 1px solid var(--line); background: rgba(255,255,255,.02); border-radius: 12px; }
+    .principle b { display: block; font-size: 12px; margin-bottom: 5px; }
+    .principle span { color: var(--muted); font-size: 10px; line-height: 1.5; }
+
+    /* EXPERIENCE */
+    .timeline { position: relative; margin-left: 8px; }
+    .timeline::before { content: ''; position: absolute; left: 7px; top: 6px; bottom: 10px; width: 1px; background: var(--line); }
+    .timeline-item { display: grid; grid-template-columns: 190px 1fr; gap: 34px; padding: 0 0 39px 34px; position: relative; }
+    .timeline-item::before { content: ''; position: absolute; left: 1px; top: 7px; width: 13px; height: 13px; background: var(--bg); border: 2px solid var(--accent); border-radius: 50%; box-shadow: 0 0 0 5px rgba(105,224,180,.08); }
+    .timeline-date { color: var(--accent); font: 10px 'DM Mono', monospace; letter-spacing: .1em; text-transform: uppercase; padding-top: 3px; }
+    .timeline-content { padding: 0 0 28px; border-bottom: 1px solid var(--line); }
+    .timeline-content h3 { font-size: 21px; letter-spacing: -.04em; margin: 0 0 5px; }
+    .timeline-company { color: #d2dce2; font-size: 12px; margin-bottom: 15px; }
+    .timeline-content p { color: var(--muted); font-size: 13px; margin-bottom: 14px; max-width: 770px; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { padding: 6px 9px; color: #c1d2dc; border: 1px solid var(--line); border-radius: 6px; font: 9px 'DM Mono', monospace; letter-spacing: .04em; }
+
+    /* PROJECTS */
+    .projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { border: 1px solid var(--line); background: linear-gradient(145deg, rgba(18,39,61,.92), rgba(12,27,44,.92)); border-radius: var(--radius); overflow: hidden; transition: transform .25s ease, border-color .25s ease; }
+    .project-card:hover { transform: translateY(-5px); border-color: rgba(105,224,180,.42); }
+    .project-art { height: 220px; position: relative; overflow: hidden; background: #112a40; border-bottom: 1px solid var(--line); }
+    .project-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(9,19,33,.42)); }
+    .project-art svg { width: 100%; height: 100%; display: block; }
+    .project-number { position: absolute; top: 16px; left: 18px; z-index: 2; color: rgba(226,244,240,.75); font: 10px 'DM Mono', monospace; letter-spacing: .14em; }
+    .project-type { position: absolute; bottom: 15px; right: 17px; z-index: 2; color: rgba(229,242,242,.8); font: 9px 'DM Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .project-body { padding: 23px 24px 25px; }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 13px; }
+    .project-meta span { font: 9px 'DM Mono', monospace; letter-spacing: .08em; color: var(--accent); text-transform: uppercase; }
+    .project-body h3 { font-size: 21px; letter-spacing: -.045em; margin-bottom: 9px; }
+    .project-body p { color: var(--muted); font-size: 12px; line-height: 1.8; margin-bottom: 16px; }
+    .project-detail { border-top: 1px solid var(--line); padding-top: 14px; display: grid; grid-template-columns: 95px 1fr; gap: 12px; }
+    .project-detail b { color: #dce7ea; font: 9px 'DM Mono', monospace; letter-spacing: .1em; text-transform: uppercase; }
+    .project-detail span { color: var(--muted); font-size: 11px; }
+
+    /* CAPABILITIES */
+    .cap-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    .cap-card { padding: 25px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,.025); min-height: 205px; }
+    .cap-icon { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; color: var(--accent); border: 1px solid rgba(105,224,180,.24); background: rgba(105,224,180,.07); margin-bottom: 22px; }
+    .cap-card h3 { font-size: 15px; margin-bottom: 8px; letter-spacing: -.025em; }
+    .cap-card p { color: var(--muted); font-size: 11px; line-height: 1.75; margin: 0; }
+    .skills-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+    .skill-group h3 { font-size: 13px; color: var(--accent); font-family: 'DM Mono', monospace; font-weight: 400; letter-spacing: .11em; text-transform: uppercase; margin-bottom: 19px; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill-pill { padding: 10px 13px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; color: #d7e2e8; font-size: 11px; }
+    .skill-note { color: var(--muted); font-size: 10px; margin-top: 18px; }
+
+    /* INNOVATION + EDUCATION */
+    .innovation-panel { display: grid; grid-template-columns: 1.1fr .9fr; gap: 45px; padding: 42px; border-radius: 22px; border: 1px solid rgba(105,224,180,.24); background: radial-gradient(circle at 90% 10%, rgba(105,224,180,.11), transparent 35%), linear-gradient(135deg, #10283b, #0d1a2b); overflow: hidden; }
+    .innovation-panel h3 { font-size: 28px; letter-spacing: -.05em; margin: 8px 0 15px; }
+    .innovation-panel p { color: var(--muted); font-size: 13px; line-height: 1.9; }
+    .innovation-list { align-self: center; display: grid; gap: 10px; }
+    .innovation-list div { padding: 13px 15px; border: 1px solid var(--line); border-radius: 10px; background: rgba(4,15,26,.24); font-size: 11px; color: #dbe7e9; }
+    .innovation-list span { color: var(--accent); font-family: 'DM Mono', monospace; margin-right: 12px; }
+    .education-card { border: 1px solid var(--line); background: rgba(255,255,255,.025); border-radius: 16px; padding: 27px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .education-card h3 { margin: 0 0 7px; font-size: 19px; }
+    .education-card p { margin: 0; color: var(--muted); font-size: 12px; }
+    .score { text-align: right; flex-shrink: 0; }
+    .score strong { display: block; font-size: 28px; color: var(--accent); letter-spacing: -.06em; }
+    .score span { font: 9px 'DM Mono', monospace; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
+
+    /* CONTACT */
+    .contact-wrap { display: grid; grid-template-columns: 1fr .9fr; gap: 60px; align-items: start; }
+    .contact-copy h2 { margin-bottom: 20px; }
+    .contact-copy p { color: var(--muted); max-width: 500px; font-size: 14px; line-height: 1.9; }
+    .contact-card { padding: 27px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+    .contact-row { display: flex; justify-content: space-between; gap: 15px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+    .contact-row:last-child { border-bottom: 0; }
+    .contact-row span:first-child { color: var(--muted); }
+    .contact-row span:last-child { color: var(--ink); text-align: right; overflow-wrap: anywhere; }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .placeholder-note { color: #d8bd86 !important; font-size: 10px !important; margin-top: 17px !important; }
+    footer { border-top: 1px solid var(--line); padding: 27px 0; color: var(--muted); font-size: 10px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+    .back-top { color: var(--accent); }
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    @media (max-width: 900px) {
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: 11px; }
+      .hero-grid { gap: 30px; }
+      .hero-card { left: -12px; }
+      .about-grid { gap: 45px; }
+      .cap-grid { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 700px) {
+      .container { width: min(100% - 34px, var(--max)); }
+      .nav { height: 68px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-cta { display: none; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 17px 22px 22px; background: #0c1a2a; border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 17px; }
+      .nav-links.open { display: flex; }
+      .nav-links a { font-size: 13px; }
+      .hero { padding: 70px 0 55px; min-height: unset; }
+      .hero-grid { grid-template-columns: 1fr; gap: 45px; }
+      .hero h1 { font-size: clamp(48px, 13vw, 68px); }
+      .hero-copy { font-size: 14px; }
+      .hero-meta { gap: 17px; margin-top: 34px; }
+      .hero-visual { min-height: 350px; }
+      .blueprint { width: min(82%, 360px); }
+      .hero-card { width: 195px; left: 0; bottom: 2%; padding: 14px; }
+      .hero-index { right: 0; font-size: 50px; }
+      .section { padding: 75px 0; }
+      .section-head { display: block; margin-bottom: 30px; }
+      .section-intro { margin-top: 16px; }
+      .about-grid, .contact-wrap { grid-template-columns: 1fr; gap: 30px; }
+      .principles { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 9px; padding-left: 28px; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .project-art { height: 195px; }
+      .cap-grid { grid-template-columns: 1fr; }
+      .cap-card { min-height: 0; }
+      .skills-layout { grid-template-columns: 1fr; gap: 34px; }
+      .innovation-panel { grid-template-columns: 1fr; padding: 26px; gap: 20px; }
+      .education-card { align-items: flex-start; }
+      .score strong { font-size: 24px; }
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Contact details supplied by Vamshi. Add a resume PDF and approved project media before publishing. -->
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Vamshi Gugulothu home">
+        <span class="brand-mark">VG.</span>
+        <span>VAMSHI GUGULOTHU<small> CIVIL ENGINEER / QUANTITY SURVEYOR</small></span>
+      </a>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#capabilities">Capabilities</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="reveal visible">
+          <div class="availability"><i></i><span>QUANTITY SURVEYING · COST MANAGEMENT</span></div>
+          <p class="eyebrow mono">CIVIL ENGINEER / HYDERABAD, INDIA</p>
+          <h1>Turning drawings<br>into <span>measurable</span><br>value.</h1>
+          <p class="hero-copy">I am Vamshi Gugulothu, a Civil Engineer and Quantity Surveyor focused on accurate measurement, transparent billing, practical cost estimation and disciplined project controls across complex construction projects.</p>
+          <div class="hero-actions">
+            <a class="button filled" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="button" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item"><strong>Client-side QS</strong><span>Current role · Sattva Group</span></div>
+            <div class="meta-item"><strong>Airport + Residential</strong><span>Project exposure</span></div>
+            <div class="meta-item"><strong>BE Civil · 2024</strong><span>Osmania University</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal visible" aria-label="Abstract architectural blueprint illustration">
+          <div class="blueprint">
+            <span class="bp-label top">STRUCTURAL STUDY / VG-026</span>
+            <span class="bp-label bottom">MEASURE · VERIFY · CONTROL</span>
+            <svg class="building-svg" viewBox="0 0 440 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g stroke="#6EE0B7" stroke-width="1.35" opacity=".88">
+                <path d="M89 424V155L220 83L351 155V424H89Z" fill="#17374A" fill-opacity=".26"/>
+                <path d="M89 155L220 229L351 155M89 208L220 282L351 208M89 261L220 335L351 261M89 314L220 388L351 314M89 367L220 441L351 367" opacity=".64"/>
+                <path d="M220 83V441M155 119V388M285 119V388" opacity=".8"/>
+                <path d="M89 155L220 229L351 155M89 155L220 83L351 155" stroke-width="2"/>
+                <path d="M112 168V408M132 180V408M176 205V408M198 218V408M242 218V408M264 205V408M308 180V408M329 168V408" opacity=".32"/>
+                <path d="M62 424H380M74 440H366M220 48V462" stroke-dasharray="4 7" opacity=".4"/>
+                <path d="M65 155H89M351 155H377M65 424H89M351 424H377"/>
+                <path d="M61 155V424M56 155H67M56 424H67" stroke="#E9C889"/>
+                <path d="M376 155V424M371 155H382M371 424H382" stroke="#E9C889"/>
+              </g>
+              <g fill="#B5F5DC" font-family="monospace" font-size="9" opacity=".85">
+                <text x="18" y="292" transform="rotate(-90 18 292)">ELEVATION / NORTH</text>
+                <text x="365" y="288" transform="rotate(90 365 288)">LEVEL REFERENCE</text>
+                <text x="221" y="30" text-anchor="middle">G + 37 / TYPICAL MASSING</text>
+                <text x="220" y="478" text-anchor="middle">CONCEPTUAL CONSTRUCTION STUDY</text>
+              </g>
+              <g stroke="#E9C889" stroke-width="1" opacity=".8"><path d="M89 444L220 484L351 444" stroke-dasharray="3 5"/><circle cx="220" cy="229" r="4" fill="#E9C889"/></g>
+            </svg>
+          </div>
+          <div class="hero-card"><span class="mini-label">CURRENT PROJECT</span><strong>Sattva Lake Ridge</strong><p>Neopolis, Kokapet · Hyderabad<br>Residential development</p></div>
+          <div class="hero-index">01—04</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">01 / PROFESSIONAL PROFILE</p><h2>Engineering insight.<br><span class="accent">Commercial discipline.</span></h2></div><p class="section-intro">A measurement-led approach to understanding scope, validating quantities and supporting better construction decisions.</p></div>
+        <div class="about-grid reveal">
+          <aside class="about-aside"><strong>“Good cost control begins with a clear understanding of what is being built, how it is measured and what the contract requires.”</strong><span>My working philosophy</span></aside>
+          <div class="about-content">
+            <p>I am a Civil Engineering graduate from University College of Engineering, Osmania University, with professional experience in quantity surveying and billing across residential and aviation infrastructure environments.</p>
+            <p>In my current client-side role with Sattva Group, I work on quantity take-offs from GFC drawings, BOQ preparation, contractor bill review, measurement verification and certification support. My scope includes RCC and finishing activities, with attention to drawing references, site measurements and supporting documentation.</p>
+            <p>Earlier, at NCC Limited's Navi Mumbai International Airport project, I gained contractor-side exposure to quantity take-offs, subcontractor bill verification and client coordination. This combination helps me understand measurement and billing from both sides of the commercial process.</p>
+            <div class="principles">
+              <div class="principle"><b>Accuracy first</b><span>Traceable quantities and clear measurement records.</span></div>
+              <div class="principle"><b>Contract awareness</b><span>Scope, BOQ descriptions and supporting documents.</span></div>
+              <div class="principle"><b>Practical delivery</b><span>Workable coordination between drawings, site and costs.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">02 / CAREER JOURNEY</p><h2>Experience built<br><span class="accent">on site and in detail.</span></h2></div><p class="section-intro">Progressing through client-side and contractor-side perspectives of project measurement, billing and cost administration.</p></div>
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-date">February 2026 — Present</div>
+            <div class="timeline-content"><h3>Quantity Surveyor / Billing Engineer</h3><div class="timeline-company">Sattva Group · Client-side · Hyderabad, Telangana</div><p>Supporting quantity surveying and commercial review for Sattva Lake Ridge at Neopolis, Kokapet. Responsibilities include quantity take-off from GFC drawings, BOQ preparation, contractor RA bill scrutiny, measurement verification and certification support across civil and finishing packages.</p><div class="tag-row"><span class="tag">GFC Quantity Take-off</span><span class="tag">RA Bill Verification</span><span class="tag">BOQ</span><span class="tag">Rate Analysis</span><span class="tag">Finishing Measurements</span><span class="tag">Cost Review</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">May 2024 — August 2025</div>
+            <div class="timeline-content"><h3>Graduate Engineer Trainee / Junior Engineer — Quantity Surveying</h3><div class="timeline-company">NCC Limited · Contractor-side · Navi Mumbai International Airport</div><p>Worked in a major airport infrastructure environment, supporting GFC-based quantity take-offs, subcontractor bill verification and coordination for client approvals. Built practical understanding of contractor-side quantity and billing workflows.</p><div class="tag-row"><span class="tag">Infrastructure</span><span class="tag">Quantity Take-off</span><span class="tag">Subcontractor Bills</span><span class="tag">Client Coordination</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">May 2023 — June 2023</div>
+            <div class="timeline-content"><h3>Civil Engineering Intern</h3><div class="timeline-company">Irrigation & CAD Department · Government of Telangana</div><p>Internship exposure to the Palamuru Rangareddy Lift Irrigation Scheme, including work related to the Kurumurthy Raya Reservoir Head Sluice design using AutoCAD and STAAD.Pro under departmental guidance.</p><div class="tag-row"><span class="tag">Irrigation Infrastructure</span><span class="tag">AutoCAD</span><span class="tag">STAAD.Pro</span><span class="tag">Design Exposure</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">03 / SELECTED PROJECTS</p><h2>Projects that shape<br><span class="accent">my perspective.</span></h2></div><p class="section-intro">A selection of professional, internship and academic work. Descriptions focus on my role and exposure rather than claiming overall project ownership.</p></div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-art"><span class="project-number">PROJECT / 01</span><span class="project-type">RESIDENTIAL · HYDERABAD</span>
+              <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="towerbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b4960"/><stop offset="1" stop-color="#0b1c30"/></linearGradient></defs><rect width="600" height="260" fill="url(#towerbg)"/><g stroke="#8ae8c5" fill="#15384b" fill-opacity=".7" stroke-width="1.3"><path d="M150 230V55L220 25L290 55V230Z"/><path d="M315 230V35L390 5L465 35V230Z"/><path d="M150 80H290M150 105H290M150 130H290M150 155H290M150 180H290M315 60H465M315 85H465M315 110H465M315 135H465M315 160H465M315 185H465" opacity=".65"/><path d="M185 45V230M220 30V230M255 45V230M350 22V230M390 8V230M430 22V230" opacity=".5"/></g><path d="M90 230H530" stroke="#dfc58d" stroke-width="2"/><g fill="#c7dedf" font-family="monospace" font-size="10" opacity=".7"><text x="25" y="28">NEOPOLIS / KOKAPET</text><text x="475" y="245">G+37</text></g><g stroke="#e9c889" stroke-dasharray="4 5" opacity=".7"><path d="M125 35V220M490 35V220"/></g></svg>
+            </div>
+            <div class="project-body"><div class="project-meta"><span>Current role</span><span>·</span><span>Client-side QS</span></div><h3>Sattva Lake Ridge</h3><p>Residential development at Neopolis, Kokapet, Hyderabad. The development comprises six towers, two basements, three podium levels and a G+37 configuration.</p><div class="project-detail"><b>My focus</b><span>GFC quantity take-off, BOQ, RA bill verification, measurement checks and civil/finishing work certification support.</span></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art"><span class="project-number">PROJECT / 02</span><span class="project-type">AVIATION INFRASTRUCTURE</span>
+              <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="airportbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#324d65"/><stop offset="1" stop-color="#0c1b30"/></linearGradient></defs><rect width="600" height="260" fill="url(#airportbg)"/><path d="M0 185L600 155V260H0Z" fill="#0a1828"/><path d="M0 210L600 180M0 235L600 205" stroke="#6c91a2" opacity=".4"/><path d="M80 185L155 95H425L510 185Z" fill="#173d52" stroke="#8de3c4" stroke-width="1.2"/><path d="M155 95L220 45H360L425 95" fill="none" stroke="#8de3c4" stroke-width="1.2"/><path d="M190 95V185M235 95V185M280 95V185M325 95V185M370 95V185M415 95V185" stroke="#8de3c4" opacity=".7"/><path d="M55 185H545" stroke="#e9c889" stroke-width="2"/><g fill="#c9e1e0" font-family="monospace" font-size="10" opacity=".75"><text x="25" y="28">NAVI MUMBAI / AIRPORT WORKS</text><text x="430" y="242">SITE QUANTITY</text></g><g stroke="#e9c889" stroke-dasharray="3 5" opacity=".7"><path d="M100 70V190M500 70V190"/></g></svg>
+            </div>
+            <div class="project-body"><div class="project-meta"><span>Previous role</span><span>·</span><span>Contractor-side</span></div><h3>Navi Mumbai International Airport</h3><p>Airport infrastructure project experience with NCC Limited, gaining exposure to contractor-side quantity surveying and commercial coordination.</p><div class="project-detail"><b>My focus</b><span>GFC quantity take-offs, subcontractor bill verification and coordination for client-side approvals.</span></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art"><span class="project-number">PROJECT / 03</span><span class="project-type">IRRIGATION · INTERNSHIP</span>
+              <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="waterbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b5365"/><stop offset="1" stop-color="#0b1c30"/></linearGradient></defs><rect width="600" height="260" fill="url(#waterbg)"/><path d="M0 180Q100 155 200 180T400 180T600 180V260H0Z" fill="#10384a"/><path d="M0 198Q100 173 200 198T400 198T600 198" fill="none" stroke="#76daba" stroke-width="1.2" opacity=".8"/><path d="M130 65H470V180H130Z" fill="#193b4d" stroke="#9be8cd" stroke-width="1.3"/><path d="M130 65L165 35H435L470 65M165 35V180M435 35V180" stroke="#9be8cd" fill="none"/><path d="M250 65V180M350 65V180M130 110H470" stroke="#9be8cd" opacity=".55"/><path d="M215 180V218M385 180V218M190 218H410" stroke="#e9c889" stroke-width="2"/><g fill="#d6e8e5" font-family="monospace" font-size="10" opacity=".75"><text x="24" y="27">PRLIS / HEAD SLUICE STUDY</text><text x="395" y="244">DESIGN EXPOSURE</text></g></svg>
+            </div>
+            <div class="project-body"><div class="project-meta"><span>Internship</span><span>·</span><span>Government of Telangana</span></div><h3>Kurumurthy Raya Reservoir Head Sluice</h3><p>Internship work connected with the Palamuru Rangareddy Lift Irrigation Scheme through the Irrigation & CAD Department, Government of Telangana.</p><div class="project-detail"><b>My focus</b><span>Design-related drafting and structural modelling exposure using AutoCAD and STAAD.Pro.</span></div></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art"><span class="project-number">PROJECT / 04</span><span class="project-type">ACADEMIC · ETABS</span>
+              <svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="seisbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34455e"/><stop offset="1" stop-color="#111d31"/></linearGradient></defs><rect width="600" height="260" fill="url(#seisbg)"/><g stroke="#9fe6cb" fill="none" stroke-width="1.2"><path d="M170 220V45H270V220M270 220V25H370V220M370 220V65H470V220"/><path d="M170 75H270M170 110H270M170 145H270M170 180H270M270 60H370M270 95H370M270 130H370M270 165H370M370 95H470M370 130H470M370 165H470" opacity=".7"/><path d="M145 220H495" stroke="#e9c889" stroke-width="2"/><path d="M130 225L150 210L170 225L190 210L210 225L230 210L250 225L270 210L290 225L310 210L330 225L350 210L370 225L390 210L410 225L430 210L450 225L470 210L490 225" stroke="#e9c889" opacity=".65"/></g><g fill="#d8e8e5" font-family="monospace" font-size="10" opacity=".75"><text x="25" y="28">SEISMIC RESPONSE / G+20</text><text x="412" y="245">ETABS MODEL</text></g><path d="M520 45V210" stroke="#e9c889" stroke-dasharray="4 5"/><path d="M510 55H530M510 200H530" stroke="#e9c889"/></svg>
+            </div>
+            <div class="project-body"><div class="project-meta"><span>Final-year project</span><span>·</span><span>Structural analysis</span></div><h3>Seismic Behaviour of a Multi-storey Building on Sloping Ground</h3><p>Academic study of a G+20 building considering soft storeys at different levels, using ETABS to examine seismic behaviour.</p><div class="project-detail"><b>My focus</b><span>Structural modelling and comparative seismic analysis as part of the undergraduate project.</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">04 / CORE CAPABILITIES</p><h2>From quantity<br>to <span class="accent">commercial clarity.</span></h2></div><p class="section-intro">The core activities and tools I bring to project measurement, billing review and cost administration.</p></div>
+        <div class="cap-grid">
+          <article class="cap-card reveal"><div class="cap-icon">⌗</div><h3>Quantity Take-off & BOQ</h3><p>Measurement from GFC drawings, quantity abstracts, BOQ preparation and scope-wise quantity tracking.</p></article>
+          <article class="cap-card reveal"><div class="cap-icon">▤</div><h3>RA Bill Verification</h3><p>Review of contractor/subcontractor claims, supporting records, claimed quantities and verified measurements.</p></article>
+          <article class="cap-card reveal"><div class="cap-icon">↗</div><h3>Rate Analysis & Estimation</h3><p>Rate build-ups, cost estimation and review of item descriptions, resources and applicable scope.</p></article>
+          <article class="cap-card reveal"><div class="cap-icon">◫</div><h3>Cost & Scope Control</h3><p>Organised quantity records, bill references, work-package tracking and commercial documentation.</p></article>
+          <article class="cap-card reveal"><div class="cap-icon">⌂</div><h3>Civil & Finishing Works</h3><p>Measurement exposure across excavation, concrete, waterproofing, tiles, plastering, paint and façade-related works.</p></article>
+          <article class="cap-card reveal"><div class="cap-icon">⌁</div><h3>Drawing & Site Coordination</h3><p>Connecting drawing references with site conditions, measurement sheets and clarification requirements.</p></article>
+        </div>
+        <div class="skills-layout" style="margin-top:58px">
+          <div class="skill-group reveal"><h3>Core software</h3><div class="skill-list"><span class="skill-pill">Microsoft Excel</span><span class="skill-pill">AutoCAD</span><span class="skill-pill">ETABS</span><span class="skill-pill">STAAD.Pro</span><span class="skill-pill">MS Project</span></div><p class="skill-note">Used across quantity surveying, drafting, structural analysis and project planning contexts.</p></div>
+          <div class="skill-group reveal"><h3>Additional tools / development</h3><div class="skill-list"><span class="skill-pill">Power BI</span><span class="skill-pill">Primavera P6</span><span class="skill-pill">Revit</span><span class="skill-pill">Navisworks</span><span class="skill-pill">BIM workflows</span></div><p class="skill-note">Areas of working knowledge and continued professional development. Proficiency can be detailed further in the resume.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="innovation">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">05 / INNOVATION & INITIATIVE</p><h2>Thinking beyond<br><span class="accent">the drawing sheet.</span></h2></div><p class="section-intro">An independent concept exploring how quantity surveying services and practical cost information could become more accessible.</p></div>
+        <div class="innovation-panel reveal">
+          <div><p class="eyebrow mono">INDEPENDENT CONCEPT / IN DEVELOPMENT</p><h3>BuildQuant <span class="accent">Solutions</span></h3><p>A concept for a digital quantity surveying service that could help homeowners and construction stakeholders understand building quantities, BOQs and cost components through clear, structured information.</p><p>The direction is to turn measurement knowledge into simple tools and client-friendly workflows—not to replace professional design, engineering approvals or site verification.</p></div>
+          <div class="innovation-list"><div><span>01</span>Building quantity estimation</div><div><span>02</span>BOQ and quantity statement formats</div><div><span>03</span>Budget and cost tracking templates</div><div><span>04</span>Rate analysis and measurement support</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="section-kicker eyebrow mono">06 / EDUCATION</p><h2>Strong fundamentals.<br><span class="accent">Continuous learning.</span></h2></div><p class="section-intro">A civil engineering foundation supported by practical project exposure and ongoing software development.</p></div>
+        <div class="education-card reveal"><div><p class="eyebrow mono" style="margin-bottom:10px">BACHELOR OF ENGINEERING</p><h3>University College of Engineering, Osmania University</h3><p>Civil Engineering · Hyderabad, Telangana · Graduated 2024</p></div><div class="score"><strong>8.23</strong><span>CGPA / 10</span></div></div>
+        <div class="tag-row reveal" style="margin-top:18px"><span class="tag">Revit Software Workshop · CANTER CADD</span><span class="tag">NIRMAAN Technical Symposium</span><span class="tag">Student Convener · NIRMAAN 2022 & 2023</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy reveal"><p class="section-kicker eyebrow mono">07 / CONTACT</p><h2>Let's build<br><span class="accent">something valuable.</span></h2><p>For professional opportunities, project discussions, quantity surveying collaboration or engineering conversations, feel free to connect.</p><div class="contact-actions"><a class="button filled" href="mailto:vamshigugul29@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button" href="https://www.linkedin.com/in/vamshigugul29/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div><p class="muted" style="font-size:10px;margin-top:17px">Available for professional networking and relevant opportunities.</p></div>
+        <div class="contact-card reveal"><p class="eyebrow mono">CONTACT DETAILS</p><div class="contact-row"><span>Name</span><span>Vamshi Gugulothu</span></div><div class="contact-row"><span>Professional focus</span><span>Quantity Surveying / Billing</span></div><div class="contact-row"><span>Location</span><span>Hyderabad, Telangana, India</span></div><div class="contact-row"><span>Email</span><span>vamshigugul29@gmail.com</span></div><div class="contact-row"><span>Phone</span><span><a href="tel:+919618307687">+91 96183 07687</a></span></div><div class="contact-row"><span>LinkedIn</span><span><a href="https://www.linkedin.com/in/vamshigugul29/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vamshigugul29</a></span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Vamshi Gugulothu. All rights reserved.</span><span>Built with purpose · Civil Engineering / Quantity Surveying</span><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('site-nav');
+    menuToggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menuToggle.textContent = open ? '✕' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+      menuToggle.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
